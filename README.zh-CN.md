@@ -17,7 +17,7 @@
 运行以下命令，从 GitHub 选择技能并为当前用户全局安装。
 
 ```sh
-npx skills add ldsink/skills --global
+npx skills add --global ldsink/skills
 ```
 
 运行以下命令，更新从本仓库全局安装的所有技能。
@@ -29,7 +29,7 @@ npx skills update --global --source ldsink/skills
 也可以用 `--skill` 指定目录中的技能名称。以下示例将指定技能复制到当前用户的全局技能目录。
 
 ```sh
-npx skills add ldsink/skills --skill maintain-linux-hosts --global --copy
+npx skills add --global ldsink/skills --skill maintain-linux-hosts --copy
 ```
 
 从本地仓库安装时，将 `ldsink/skills` 替换为仓库根目录的路径。如果当前就在仓库根目录，可直接使用 `.`。

@@ -17,7 +17,7 @@ Select a skill to review its scope, prerequisites, and instructions.
 Run the following command to select skills from GitHub and install them globally for your user account.
 
 ```sh
-npx skills add ldsink/skills --global
+npx skills add --global ldsink/skills
 ```
 
 Run the following command to update all skills installed globally from this repository.
@@ -29,7 +29,7 @@ npx skills update --global --source ldsink/skills
 To install a specific skill, pass its name from the catalog with `--skill`. The following example installs a copy globally for your user account.
 
 ```sh
-npx skills add ldsink/skills --skill maintain-linux-hosts --global --copy
+npx skills add --global ldsink/skills --skill maintain-linux-hosts --copy
 ```
 
 To install from a local checkout, replace `ldsink/skills` with the path to the repository root. Use `.` if you're already in that directory.
