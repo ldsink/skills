@@ -8,9 +8,9 @@ A collection of skills for coding agents. Install only the skills you need, eith
 
 Select a skill to review its scope, prerequisites, and instructions.
 
-| Skill                                                        | When to use it                                                                                                         |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect remote Linux hosts, review authentication logs, or perform rolling maintenance over SSH. Read-only by default. |
+| Skill                                                        | When to use it                                                                                                                                                                                           |
+| ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect remote Linux hosts, review authentication logs, or perform rolling maintenance over SSH. Routine inspections install package updates by default. Request a read-only inspection to skip updates. |
 
 ## Installation and updates
 
