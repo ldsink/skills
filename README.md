@@ -1,25 +1,35 @@
 # Agent Skills
 
-可按需安装的 Agent 技能集合。每个技能独立存放在 `skills/<name>/SKILL.md`。
+English | [简体中文](README.zh-CN.md)
 
-## 远程 Linux 节点维护
+A collection of agent skills you can install individually. Each skill lives in its own directory under `skills/<name>/SKILL.md`.
 
-[maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) 用于节点巡检、上线验收和滚动维护。默认只读，使用已有的 SSH 配置和权限。
+## Remote Linux node maintenance
 
-从仓库根目录安装到当前项目，也可以在其他项目中将 `.` 换成本仓库的绝对路径。
+Use [maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) to inspect Linux hosts, verify new nodes before they go live, and perform rolling maintenance. It uses your existing SSH configuration and permissions. Checks are read-only by default.
+
+## Installation
+
+Run this command from the repository root to install the skill in the current project. To install it in another project, run the command there and replace `.` with the absolute path to this repository.
 
 ```sh
 npx skills add . --skill maintain-remote-nodes
 ```
 
-从 GitHub 安装到当前用户的全局技能目录。
+To install the skill globally for your user account from GitHub, run
 
 ```sh
 npx skills add ldsink/skills --skill maintain-remote-nodes --global --copy
 ```
 
-在 Codex 中使用时，将示例中的 SSH 别名替换为实际目标。
+## Examples
 
-> 用 $maintain-remote-nodes 只读巡检 web-01 和 web-02，磁盘使用率超过 85% 时提醒我，逐台列出未验证的项目。
+In Codex, replace the SSH aliases in these prompts with your own.
 
-> 用 $maintain-remote-nodes 检查 db-01 的时间同步，报告当前上游和最近的同步结果。
+> Use $maintain-remote-nodes to run read-only checks on web-01 and web-02. Flag disk usage above 85% and list anything you couldn't verify for each host.
+
+> Use $maintain-remote-nodes to check time synchronization on db-01. Report the current upstream time source and the result of the last sync.
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE).
