@@ -1,5 +1,5 @@
 ---
-name: maintain-remote-nodes
+name: maintain-linux-hosts
 description: 巡检和维护远程 Linux 节点。用于新节点上线验收、批量主机巡检，以及按需处理 SSH 登录、入侵迹象排查、NTP 时间同步、磁盘容量、软件包更新、滚动重启、Docker 资源清理、Debian/Ubuntu 系列登录提示和 Fedora/RHEL 系列的 Cockpit 卸载。默认只读，按节点报告结果。
 ---
 
