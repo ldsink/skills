@@ -8,6 +8,8 @@
 
 [maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) 用于节点巡检、上线验收和滚动维护。默认只读，使用已有的 SSH 配置和权限。
 
+可按需关闭 Ubuntu 登录时的推广提示，或在 Rocky Linux 上移除 Cockpit。
+
 ## 安装
 
 从仓库根目录安装到当前项目，也可以在其他项目中将 `.` 换成本仓库的绝对路径。
