@@ -6,7 +6,7 @@
 
 ## 远程 Linux 节点维护
 
-[maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) 用于节点巡检、上线验收和滚动维护。默认只读，使用已有的 SSH 配置和权限。
+[maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) 用于节点巡检、上线验收和滚动维护。默认只读，使用已有的 SSH 配置和权限。完整巡检会查看认证日志并提示可疑入侵迹象，默认检查最近 24 小时，也可指定时间段。
 
 可按需关闭 Debian/Ubuntu 系列系统的登录推广提示，或在 Fedora/RHEL 系列系统上移除 Cockpit。
 

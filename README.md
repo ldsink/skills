@@ -6,7 +6,7 @@ A collection of agent skills you can install individually. Each skill lives in i
 
 ## Remote Linux node maintenance
 
-Use [maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) to inspect Linux hosts, verify new nodes before they go live, and perform rolling maintenance. It uses your existing SSH configuration and permissions. Checks are read-only by default.
+Use [maintain-remote-nodes](skills/maintain-remote-nodes/SKILL.md) to inspect Linux hosts, verify new nodes before they go live, and perform rolling maintenance. It uses your existing SSH configuration and permissions. Checks are read-only by default. A full inspection reviews authentication logs for signs of intrusion over the last 24 hours unless you specify another time range.
 
 Optional tasks include suppressing promotional login messages on Debian/Ubuntu systems and removing Cockpit on Fedora/RHEL systems.
 
