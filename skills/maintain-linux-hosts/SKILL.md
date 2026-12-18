@@ -1,6 +1,6 @@
 ---
 name: maintain-linux-hosts
-description: 巡检和维护远程 Linux 节点。常规巡检默认安装系统软件包更新，可指定只读巡检。用于新节点上线验收、批量主机巡检，以及按需处理 SSH 登录、入侵迹象排查、NTP 时间同步、磁盘容量、滚动重启、Docker 资源清理、Debian/Ubuntu 系列登录提示和 Fedora/RHEL 系列的 Cockpit 卸载。按节点报告结果。
+description: 巡检和维护远程 Linux 节点。常规巡检默认安装系统软件包更新，可指定只读巡检。用于新节点上线验收、批量主机巡检，以及按需处理 SSH 登录、入侵迹象排查、NTP 时间同步、磁盘容量、滚动重启、Docker 资源清理、Debian/Ubuntu 系列登录提示和 Fedora/RHEL 系列的 Cockpit 卸载。按节点报告结果，可按外部巡检汇总表的列补采数据，仅在用户要求时回填。
 ---
 
 # 远程 Linux 节点巡检与维护
