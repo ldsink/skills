@@ -20,10 +20,10 @@
 npx skills add ldsink/skills --global
 ```
 
-运行以下命令更新所有全局安装的技能，包括来自其他仓库的技能。
+运行以下命令，更新从本仓库全局安装的所有技能。
 
 ```sh
-npx skills update --global
+npx skills update --global --source ldsink/skills
 ```
 
 也可以用 `--skill` 指定目录中的技能名称。以下示例将指定技能复制到当前用户的全局技能目录。

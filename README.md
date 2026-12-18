@@ -20,10 +20,10 @@ Run the following command to select skills from GitHub and install them globally
 npx skills add ldsink/skills --global
 ```
 
-Run the following command to update all globally installed skills, including those from other repositories.
+Run the following command to update all skills installed globally from this repository.
 
 ```sh
-npx skills update --global
+npx skills update --global --source ldsink/skills
 ```
 
 To install a specific skill, pass its name from the catalog with `--skill`. The following example installs a copy globally for your user account.
