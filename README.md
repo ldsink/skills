@@ -8,9 +8,9 @@ A collection of skills for coding agents. Install only the skills you need, eith
 
 Select a skill to review its scope, prerequisites, and instructions.
 
-| Skill                                                        | When to use it                                                                                                                                                                                                                                         |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect Linux hosts over SSH and fill in summary tables on request. Routine inspections install package updates and, when applicable, restrict password and RSA login for the current account and restart SSH. Request read-only mode to skip changes. |
+| Skill                                                        | When to use it                                                                                                                                                                                                                                                       |
+| ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Routine Linux inspections over SSH apply package updates, adjust SSH settings, clean up Docker resources, suppress MOTD ads, remove Cockpit and restart services as needed. Host reboots are manual. Supports read-only checks and summary table updates on request. |
 
 ## Installation and updates
 
