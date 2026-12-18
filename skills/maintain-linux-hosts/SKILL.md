@@ -5,6 +5,14 @@ description: 用于远程 Linux 主机巡检、上线验收、入侵迹象排查
 
 # 远程 Linux 节点巡检与维护
 
+## 版本检查
+
+每次调用时，除非用户明确跳过，否则先在本地运行 `npx skills check --global --source ldsink/skills maintain-linux-hosts`。项目级安装时，检查和更新命令均将 `--global` 换为 `--project`。
+
+- 确认当前技能已是最新版后继续。按命令输出判断，不单凭退出码。
+- 提示有新版时暂停，不自动更新。提示用户运行 `npx skills update --global --source ldsink/skills maintain-linux-hosts`，更新后重新调用技能。
+- 检查失败、未匹配到安装记录或无法确认版本时，说明原因，等待用户决定是否继续。
+
 ## 确定范围
 
 - 从用户指定的主机、SSH 别名或资产清单确定目标。目标不明确时先确认范围，不遍历所有可访问的主机。使用已有连接配置，遇到主机密钥不匹配时暂停该节点并核实身份。
