@@ -26,10 +26,10 @@ npx skills add --global ldsink/skills
 npx skills update --global --source ldsink/skills
 ```
 
-也可以用 `--skill` 指定目录中的技能名称。以下示例将指定技能复制到当前用户的全局技能目录。
+也可以用 `--skill` 指定目录中的技能名称。以下示例为当前用户全局安装指定技能。
 
 ```sh
-npx skills add --global ldsink/skills --skill maintain-linux-hosts --copy
+npx skills add --global ldsink/skills --skill maintain-linux-hosts
 ```
 
 从本地仓库安装时，将 `ldsink/skills` 替换为仓库根目录的路径。如果当前就在仓库根目录，可直接使用 `.`。

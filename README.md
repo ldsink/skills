@@ -26,10 +26,10 @@ Run the following command to update all skills installed globally from this repo
 npx skills update --global --source ldsink/skills
 ```
 
-To install a specific skill, pass its name from the catalog with `--skill`. The following example installs a copy globally for your user account.
+To install a specific skill, pass its name from the catalog with `--skill`. The following example installs the skill globally for your user account.
 
 ```sh
-npx skills add --global ldsink/skills --skill maintain-linux-hosts --copy
+npx skills add --global ldsink/skills --skill maintain-linux-hosts
 ```
 
 To install from a local checkout, replace `ldsink/skills` with the path to the repository root. Use `.` if you're already in that directory.
