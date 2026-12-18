@@ -2,35 +2,37 @@
 
 English | [简体中文](README.zh-CN.md)
 
-A collection of agent skills you can install individually. Each skill lives in its own directory under `skills/<name>/SKILL.md`.
+A collection of skills for coding agents. Install only the skills you need, either for one project or across projects.
 
-## Remote Linux node maintenance
+## Skill catalog
 
-Use [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) to inspect Linux hosts, verify new nodes before they go live, and perform rolling maintenance. It uses your existing SSH configuration and permissions. Checks are read-only by default. A full inspection reviews authentication logs for signs of intrusion over the last 24 hours unless you specify another time range.
+Select a skill to review its scope, prerequisites, and instructions.
 
-Optional tasks include suppressing promotional login messages on Debian/Ubuntu systems and removing Cockpit on Fedora/RHEL systems.
+| Skill | When to use it |
+| --- | --- |
+| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect remote Linux hosts, review authentication logs, or perform rolling maintenance over SSH. Read-only by default. |
 
 ## Installation
 
-Run this command from the repository root to install the skill in the current project. To install it in another project, run the command there and replace `.` with the absolute path to this repository.
+Run the following command in your project to choose skills from GitHub.
 
 ```sh
-npx skills add . --skill maintain-linux-hosts
+npx skills add ldsink/skills
 ```
 
-To install the skill globally for your user account from GitHub, run
+To install a specific skill, pass its name from the catalog with `--skill`. The following example installs a copy globally for your user account.
 
 ```sh
 npx skills add ldsink/skills --skill maintain-linux-hosts --global --copy
 ```
 
-## Examples
+To install from a local checkout, replace `ldsink/skills` with the path to the repository root. Use `.` if you're already in that directory.
 
-In Codex, replace the SSH aliases in these prompts with your own.
+## Using skills in Codex
+
+Type `$` and select an installed skill. Describe the task, its scope, and any constraints. For example, to request a read-only inspection of two hosts, use their SSH aliases in the prompt.
 
 > Use $maintain-linux-hosts to run read-only checks on web-01 and web-02. Flag disk usage above 85% and list anything you couldn't verify for each host.
-
-> Use $maintain-linux-hosts to check time synchronization on db-01. Report the current upstream time source and the result of the last sync.
 
 ## License
 
