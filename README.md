@@ -8,9 +8,9 @@ A collection of skills for coding agents. Install only the skills you need, eith
 
 Select a skill to review its scope, prerequisites, and instructions.
 
-| Skill                                                        | When to use it                                                                                                                                                                                                                                                   |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect remote Linux hosts over SSH, investigate suspicious logins, and perform rolling maintenance. Routine inspections install package updates unless you request read-only mode. The skill can collect data for your summary table and fill it in on request. |
+| Skill                                                        | When to use it                                                                                                                                                                                                                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect Linux hosts over SSH and fill in summary tables on request. Routine inspections install package updates and, when applicable, restrict password and RSA login for the current account and restart SSH. Request read-only mode to skip changes. |
 
 ## Installation and updates
 
