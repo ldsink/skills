@@ -12,12 +12,18 @@ Select a skill to review its scope, prerequisites, and instructions.
 | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
 | [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Inspect remote Linux hosts, review authentication logs, or perform rolling maintenance over SSH. Read-only by default. |
 
-## Installation
+## Installation and updates
 
 Run the following command to select skills from GitHub and install them globally for your user account.
 
 ```sh
 npx skills add ldsink/skills --global
+```
+
+Run the following command to update all globally installed skills, including those from other repositories.
+
+```sh
+npx skills update --global
 ```
 
 To install a specific skill, pass its name from the catalog with `--skill`. The following example installs a copy globally for your user account.
