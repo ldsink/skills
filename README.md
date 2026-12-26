@@ -14,6 +14,8 @@ Select a skill to review its scope, prerequisites, and instructions.
 
 ## Installation and updates
 
+Before each run, `maintain-linux-hosts` checks for updates unless you skip the check. It pauses if an update is available. If a network error prevents the check, it warns you and continues with the installed version.
+
 Run the following command to select skills from GitHub and install them globally for your user account.
 
 ```sh
