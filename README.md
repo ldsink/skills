@@ -10,7 +10,7 @@ Select a skill to review its scope, prerequisites, and instructions.
 
 | Skill                                                        | When to use it                                                                                                                                                                                                                                                       |
 | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Routine Linux inspections over SSH apply package updates, adjust SSH settings, clean up Docker resources, suppress MOTD ads, remove Cockpit and restart services as needed. Host reboots are manual. Supports read-only checks and summary table updates on request. |
+| [maintain-linux-hosts](skills/maintain-linux-hosts/SKILL.md) | Routine Linux inspections over SSH apply package updates, adjust SSH settings, clean up Docker resources, suppress MOTD ads, remove Cockpit and restart services as needed. Host reboots are manual. Supports read-only checks and summary table updates on request. If network issues prevent a remote Docker pull, the agent can pull locally and transfer the image over SSH. |
 
 ## Installation and updates
 
