@@ -1,5 +1,5 @@
 ---
-name: review-pr
+name: review-pull-request
 description: 评审或复审 Pull Request（PR）和 Merge Request（MR），根据需求、代码差异和验证结果判断合入风险，撰写作者能直接采取行动的评审评论。适用于请求代码评审、复核整改或起草评审意见的场景。
 ---
 
